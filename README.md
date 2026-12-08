@@ -28,5 +28,5 @@
 
 ## 📫 Let's connect
 
-- LinkedIn: [TU-PERFIL](https://linkedin.com/in/TU-PERFIL)
+- LinkedIn: [MI-PERFIL](https://www.linkedin.com/in/omar-michel-carmona-villalobos-b29a37291/)
 - Email: michel.carmona31@gmail.com
